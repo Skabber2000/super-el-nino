@@ -167,18 +167,73 @@ def build(lang: str) -> str:
     return out
 
 
+INDEX_CSS = """
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+color:#1a2233;background:#f7f8fa;min-height:100vh;}
+.hero{background:linear-gradient(135deg,#141E3C 0%,#1f2c52 55%,#2a3a68 100%);
+color:#fff;padding:64px 28px 56px;text-align:center;}
+.hero h1{font-size:38px;font-weight:800;line-height:1.15;}
+.hero h1 .hl{color:#E8611A;}
+.hero p{color:#c7d0e0;font-size:18px;max-width:720px;margin:14px auto 0;}
+.wrap{max-width:880px;margin:-28px auto 0;padding:0 24px 60px;}
+.pick{background:#fff;border:1px solid #dde2ea;border-radius:14px;padding:30px 28px;
+box-shadow:0 8px 30px rgba(20,30,60,.08);}
+.pick h2{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+color:#E8611A;margin-bottom:18px;text-align:center;}
+.langs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.langs a{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border-radius:10px;
+border:1px solid #dde2ea;text-decoration:none;color:#141E3C;background:#fbfcfe;
+transition:all .15s;}
+.langs a:hover{border-color:#E8611A;box-shadow:0 4px 14px rgba(232,97,26,.15);
+transform:translateY(-2px);}
+.langs a .nat{font-size:18px;font-weight:700;}
+.langs a .en{font-size:12.5px;color:#5b6675;}
+.foot{text-align:center;color:#5b6675;font-size:13px;margin-top:26px;}
+.foot a{color:#1d5fa8;}
+@media(max-width:680px){.langs{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:30px}}
+"""
+# native name, English label, ltr/rtl
+LANG_META = {
+    "en": ("English", "English"), "uk": ("Українська", "Ukrainian"),
+    "pt": ("Português", "Portuguese"), "zh": ("中文", "Chinese"),
+    "es": ("Español", "Spanish"), "fr": ("Français", "French"),
+    "ja": ("日本語", "Japanese"), "he": ("עברית", "Hebrew"),
+    "ar": ("العربية", "Arabic"),
+}
+
+
+def _index_html() -> str:
+    cards = "".join(
+        f'<a href="report_{c}.html" lang="{c}">'
+        f'<span class="nat">{nat}</span><span class="en">{en}</span></a>'
+        for c, (nat, en) in LANG_META.items())
+    return (
+        "<!doctype html><html lang='en'><head><meta charset='utf-8'>"
+        "<meta name='viewport' content='width=device-width,initial-scale=1'>"
+        "<title>Super El Nino: A Global Risk Assessment</title>"
+        "<meta name='description' content='A probabilistic, multilingual risk "
+        "assessment of the next super El Nino — climate, economic and security "
+        "consequences from the Pacific to Europe and the world.'>"
+        f"<style>{INDEX_CSS}</style></head><body>"
+        "<div class='hero'><h1>Super El Ni&ntilde;o: "
+        "<span class='hl'>A Global Risk Assessment</span></h1>"
+        "<p>Climate, economic and security consequences of the next very-strong "
+        "El Ni&ntilde;o &mdash; from the equatorial Pacific to Europe, the wider "
+        "world, the global economy and the security order.</p></div>"
+        "<div class='wrap'><div class='pick'><h2>Choose your language</h2>"
+        f"<div class='langs'>{cards}</div></div>"
+        "<p class='foot'>Built on open observing-system data &bull; "
+        "<a href='https://github.com/Skabber2000/super-el-nino'>source on GitHub</a>"
+        "</p></div></body></html>")
+
+
 def build_all() -> None:
     for code in LANGS:
         build(code)
-    # simple index
-    items = "".join(f"<li><a href='report_{c}.html'>{n}</a></li>"
-                    for c, n in LANGS.items())
-    idx = (f"<!doctype html><meta charset='utf-8'><title>Super El Nino - "
-           f"Global Risk Assessment</title><h1>Super El Ni&ntilde;o: A Global "
-           f"Risk Assessment</h1><p>Select language:</p><ul>{items}</ul>")
     with open(os.path.join(HERE, "index.html"), "w", encoding="utf-8") as f:
-        f.write(idx)
-    print("wrote index.html")
+        f.write(_index_html())
+    print("wrote index.html (styled landing page)")
 
 
 if __name__ == "__main__":
