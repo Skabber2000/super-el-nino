@@ -1,0 +1,4054 @@
+{
+  "generated_utc": "2026-06-13 15:59 UTC",
+  "config": {
+    "mc": {
+      "slope_tropo": -0.03,
+      "ssw_logit_a": -0.619,
+      "ssw_logit_b": 0.588,
+      "ssw_logit_c": 0.531,
+      "delta_ssw": -0.55,
+      "delta_nossw": 0.2,
+      "sigma_internal": 0.55,
+      "n_members": 200000
+    },
+    "hazard_thresholds": {
+      "cold_C": -1.0,
+      "wet_pct": 20.0,
+      "dry_pct": -20.0,
+      "storm_pct": 20.0
+    }
+  },
+  "super_events": [
+    "1982/83",
+    "1997/98",
+    "2015/16"
+  ],
+  "precursors": {
+    "lead_lag": {
+      "lags_months": [
+        -18,
+        -17,
+        -16,
+        -15,
+        -14,
+        -13,
+        -12,
+        -11,
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "corr": [
+        -0.288200816032346,
+        -0.31131214190980083,
+        -0.3403669669161746,
+        -0.37574731121837457,
+        -0.41528598739547273,
+        -0.4584047143545706,
+        -0.5028877817257975,
+        -0.5466814654390847,
+        -0.5867504485198192,
+        -0.616211158419809,
+        -0.6287428112704413,
+        -0.6194551136166393,
+        -0.5871361094451689,
+        -0.529033108997501,
+        -0.44505611252513977,
+        -0.33501082675501953,
+        -0.19882368981063084,
+        -0.04294994377115716,
+        0.11603137034531807,
+        0.2547633519182723,
+        0.3611118697627267,
+        0.4340754837092305,
+        0.4792689197449101,
+        0.5027480905122863,
+        0.508878080275961,
+        0.4998040109245134,
+        0.47914188644624145,
+        0.4522207886825922,
+        0.42341312955246047,
+        0.3965970394498268,
+        0.37419260290538725,
+        0.3577046344770418,
+        0.34846020528956373,
+        0.34226758479638153,
+        0.33597428714861366,
+        0.3257734942624387,
+        0.31094533213244435
+      ],
+      "peak_lag": 6,
+      "peak_corr": 0.508878080275961,
+      "corr_at_zero": 0.11603137034531807
+    },
+    "state": {
+      "wwv_date": "2026-04",
+      "wwv_z": 1.9607749511453294,
+      "wwv_trend_6mo": 2.1660018863232504,
+      "interpretation": "strongly recharged -> elevated risk of El Nino development",
+      "snow_last_oct_km2": 10838644.0,
+      "snow_oct_z": 0.2305936069071293
+    }
+  },
+  "satellite": {
+    "latest_date": "2026-05-28",
+    "nino34_validation": {
+      "correlation": 0.9593137249404221,
+      "rmse": 0.24612376365507838,
+      "n": 174
+    }
+  },
+  "global_teleconnections": {
+    "catalog": [
+      {
+        "continent": "North America",
+        "name": "US Gulf Coast & Southeast",
+        "season": "DJF",
+        "confidence": 3,
+        "impacts": {
+          "drought": -1,
+          "flood": 2,
+          "heat": -1,
+          "cold": -1,
+          "storm": 1
+        },
+        "mechanism": "Strengthened subtropical jet -> wetter, stormier southern tier."
+      },
+      {
+        "continent": "North America",
+        "name": "US Pacific NW & N. Rockies",
+        "season": "DJF",
+        "confidence": 2,
+        "impacts": {
+          "drought": 1,
+          "flood": -1,
+          "heat": 1,
+          "cold": -1,
+          "storm": -1
+        },
+        "mechanism": "Amplified ridge -> warmer, drier Northwest."
+      },
+      {
+        "continent": "North America",
+        "name": "Canada & northern US",
+        "season": "DJF",
+        "confidence": 3,
+        "impacts": {
+          "drought": 1,
+          "flood": 0,
+          "heat": 2,
+          "cold": -2,
+          "storm": 0
+        },
+        "mechanism": "Reliably milder-than-normal northern winters."
+      },
+      {
+        "continent": "North America",
+        "name": "California & Southwest",
+        "season": "DJF",
+        "confidence": 2,
+        "impacts": {
+          "drought": -1,
+          "flood": 1,
+          "heat": 0,
+          "cold": 0,
+          "storm": 1
+        },
+        "mechanism": "Southward storm track can wet the SW (event-dependent)."
+      },
+      {
+        "continent": "South America",
+        "name": "Coastal Peru & Ecuador",
+        "season": "DJF",
+        "confidence": 3,
+        "impacts": {
+          "drought": -2,
+          "flood": 2,
+          "heat": 1,
+          "cold": 0,
+          "storm": 1
+        },
+        "mechanism": "Warm coastal SST -> torrential rain & flooding (the original El Nino)."
+      },
+      {
+        "continent": "South America",
+        "name": "S. Brazil, Uruguay, NE Argentina",
+        "season": "DJF",
+        "confidence": 3,
+        "impacts": {
+          "drought": -1,
+          "flood": 2,
+          "heat": 0,
+          "cold": 0,
+          "storm": 1
+        },
+        "mechanism": "Enhanced subtropical moisture flux -> wet spring/summer."
+      },
+      {
+        "continent": "South America",
+        "name": "Amazonia & NE Brazil (Nordeste)",
+        "season": "DJF",
+        "confidence": 3,
+        "impacts": {
+          "drought": 2,
+          "flood": -1,
+          "heat": 1,
+          "cold": 0,
+          "storm": 0
+        },
+        "mechanism": "Eastward Walker-cell shift -> suppressed convection, drought."
+      },
+      {
+        "continent": "Australia / Maritime",
+        "name": "Eastern Australia",
+        "season": "DJF",
+        "confidence": 4,
+        "impacts": {
+          "drought": 2,
+          "flood": -2,
+          "heat": 2,
+          "cold": 0,
+          "storm": -1
+        },
+        "mechanism": "Walker-cell shift east -> drought/heat/bushfire; strongest global signal."
+      },
+      {
+        "continent": "Australia / Maritime",
+        "name": "Indonesia, Philippines, New Guinea",
+        "season": "DJF",
+        "confidence": 3,
+        "impacts": {
+          "drought": 2,
+          "flood": -1,
+          "heat": 1,
+          "cold": 0,
+          "storm": -1
+        },
+        "mechanism": "Suppressed convection over the Maritime Continent."
+      },
+      {
+        "continent": "Asia",
+        "name": "India (SW monsoon)",
+        "season": "JJAS (developing yr)",
+        "confidence": 2,
+        "impacts": {
+          "drought": 1,
+          "flood": -1,
+          "heat": 1,
+          "cold": 0,
+          "storm": 0
+        },
+        "mechanism": "Developing-El-Nino summers tend to weaken the monsoon (IOD-modulated)."
+      },
+      {
+        "continent": "Asia",
+        "name": "Mainland Southeast Asia",
+        "season": "DJF",
+        "confidence": 2,
+        "impacts": {
+          "drought": 1,
+          "flood": -1,
+          "heat": 1,
+          "cold": 0,
+          "storm": 0
+        },
+        "mechanism": "Drier dry-season across Indochina."
+      },
+      {
+        "continent": "Asia",
+        "name": "Japan & Korea",
+        "season": "DJF",
+        "confidence": 2,
+        "impacts": {
+          "drought": 0,
+          "flood": 0,
+          "heat": 1,
+          "cold": -1,
+          "storm": 0
+        },
+        "mechanism": "Tendency toward milder winters."
+      },
+      {
+        "continent": "Africa",
+        "name": "Southern Africa",
+        "season": "DJF",
+        "confidence": 3,
+        "impacts": {
+          "drought": 2,
+          "flood": -1,
+          "heat": 2,
+          "cold": 0,
+          "storm": 0
+        },
+        "mechanism": "Summer-rains failure -> drought & heat; major food-security impact."
+      },
+      {
+        "continent": "Africa",
+        "name": "East Africa (short rains)",
+        "season": "OND",
+        "confidence": 3,
+        "impacts": {
+          "drought": -2,
+          "flood": 2,
+          "heat": 0,
+          "cold": 0,
+          "storm": 0
+        },
+        "mechanism": "Enhanced OND short rains -> flooding (often with positive IOD)."
+      },
+      {
+        "continent": "Africa",
+        "name": "Sahel & West Africa",
+        "season": "JAS",
+        "confidence": 1,
+        "impacts": {
+          "drought": 1,
+          "flood": 0,
+          "heat": 1,
+          "cold": 0,
+          "storm": 0
+        },
+        "mechanism": "Weak, variable signal."
+      },
+      {
+        "continent": "Europe",
+        "name": "N & Central Europe (late winter)",
+        "season": "JFM",
+        "confidence": 1,
+        "impacts": {
+          "drought": 1,
+          "flood": -1,
+          "heat": -1,
+          "cold": 1,
+          "storm": -1
+        },
+        "mechanism": "Negative-NAO-leaning probability shift; low signal-to-noise."
+      },
+      {
+        "continent": "Europe",
+        "name": "Iberia & Mediterranean",
+        "season": "JFM",
+        "confidence": 2,
+        "impacts": {
+          "drought": -1,
+          "flood": 1,
+          "heat": 0,
+          "cold": 0,
+          "storm": 1
+        },
+        "mechanism": "Wetter/stormier south under the displaced storm track."
+      }
+    ],
+    "contrast": {
+      "europe_max_confidence": "medium",
+      "n_high_confidence_elsewhere": 9,
+      "high_confidence_regions": [
+        "US Gulf Coast & Southeast",
+        "Canada & northern US",
+        "Coastal Peru & Ecuador",
+        "S. Brazil, Uruguay, NE Argentina",
+        "Amazonia & NE Brazil (Nordeste)",
+        "Eastern Australia",
+        "Indonesia, Philippines, New Guinea",
+        "Southern Africa",
+        "East Africa (short rains)"
+      ],
+      "n_regions": 17,
+      "n_continents": 6
+    }
+  },
+  "economy": {
+    "gdp_losses_tn": {
+      "1982/83 event (5-yr loss)": 4.1,
+      "1997/98 event (5-yr loss)": 5.7
+    },
+    "century_projection_tn": 84.0,
+    "commodity_inflation_pct": 3.5,
+    "enso_share_commodity_inflation_pct": 20,
+    "commodities": [
+      {
+        "name": "Rice",
+        "price_effect": 2,
+        "confidence": 3,
+        "drivers": "Drought in India/SE Asia/Indonesia; output -20-50% risk."
+      },
+      {
+        "name": "Palm oil",
+        "price_effect": 2,
+        "confidence": 3,
+        "drivers": "Indonesia/Malaysia drought (cf. 2015/16 spike)."
+      },
+      {
+        "name": "Fishmeal",
+        "price_effect": 2,
+        "confidence": 3,
+        "drivers": "Peru anchoveta collapse -> aquaculture-feed shock."
+      },
+      {
+        "name": "Sugar",
+        "price_effect": 1,
+        "confidence": 3,
+        "drivers": "India & Thailand cane drought."
+      },
+      {
+        "name": "Wheat",
+        "price_effect": 1,
+        "confidence": 2,
+        "drivers": "E. Australia drought; ~25% of price variance ENSO-linked."
+      },
+      {
+        "name": "Coffee (robusta)",
+        "price_effect": 1,
+        "confidence": 2,
+        "drivers": "Vietnam/Indonesia/Brazil dryness."
+      },
+      {
+        "name": "Cocoa",
+        "price_effect": 1,
+        "confidence": 1,
+        "drivers": "West-Africa signal weak/variable."
+      },
+      {
+        "name": "Maize",
+        "price_effect": 1,
+        "confidence": 2,
+        "drivers": "Southern-Africa failure; mixed in the Americas."
+      },
+      {
+        "name": "Soybeans",
+        "price_effect": -1,
+        "confidence": 2,
+        "drivers": "Wet S. Brazil/Argentina can BOOST supply (flood risk)."
+      },
+      {
+        "name": "Natural gas / power",
+        "price_effect": 1,
+        "confidence": 2,
+        "drivers": "Hydropower deficits + cooling demand (drought/heat)."
+      }
+    ],
+    "hotspots": [
+      {
+        "region": "Southern Africa",
+        "staple": "Maize",
+        "risk": "Summer-rains failure -> harvest collapse; 2015/16 left tens of millions food-insecure.",
+        "confidence": 3
+      },
+      {
+        "region": "Horn / East Africa",
+        "staple": "Mixed / pasture",
+        "risk": "Short-rains flooding then volatility; displacement & crop/livestock loss.",
+        "confidence": 3
+      },
+      {
+        "region": "SE Asia (Indonesia, Philippines)",
+        "staple": "Rice",
+        "risk": "Drought cuts paddy output -> import dependence & price spikes.",
+        "confidence": 3
+      },
+      {
+        "region": "Central America Dry Corridor",
+        "staple": "Maize & coffee",
+        "risk": "Drought stresses subsistence maize and coffee belts.",
+        "confidence": 2
+      },
+      {
+        "region": "India / South Asia",
+        "staple": "Rice & wheat",
+        "risk": "Monsoon weakening risk -> food inflation, export curbs.",
+        "confidence": 2
+      }
+    ],
+    "climate_amplification": "A warming baseline compounds El Nino: the same circulation anomaly now lands on hotter, thirstier conditions, so droughts and heatwaves break records more easily, and models project more frequent strong/super events (Cai et al.). The Callahan & Mankin $84tn century projection already embeds this amplification -- the economic tail grows as the climate warms."
+  },
+  "conflict": {
+    "kb_context": {
+      "ukraine_theater_risk": 3.6,
+      "mideast_theater_risk": 3.9,
+      "attrition_baseline_pct": 50,
+      "posture": "high-tempo static drone war; no diplomatic breakthrough (mid-2026)"
+    },
+    "ru_ua": {
+      "factors": [
+        {
+          "factor": "Civilian energy & heating pressure",
+          "tilt": 2,
+          "confidence": 3,
+          "mechanism": "A colder Ukrainian winter (cold-winter odds ~x1.5) amplifies Russia's energy-grid strike campaign -> greater civilian hardship and pressure on Kyiv. KB lists 'cuts off energy' as doctrine."
+        },
+        {
+          "factor": "Russian hydrocarbon revenue",
+          "tilt": 1,
+          "confidence": 2,
+          "mechanism": "El Nino lifts gas/energy prices (hydropower deficits, cooling demand) -> more export revenue funding the Russian war economy."
+        },
+        {
+          "factor": "Grain export-revenue asymmetry",
+          "tilt": 1,
+          "confidence": 2,
+          "mechanism": "El Nino raises wheat prices; Russia (No.1 exporter) ships unimpeded while Ukraine's exports are Black-Sea-constrained."
+        },
+        {
+          "factor": "Battlefield ground trafficability",
+          "tilt": 0,
+          "confidence": 2,
+          "mechanism": "Hard-frozen ground (vs rasputitsa mud) aids whichever side manoeuvres -> direction-neutral given the static front."
+        },
+        {
+          "factor": "Western air-defence / munitions bandwidth",
+          "tilt": 1,
+          "confidence": 2,
+          "mechanism": "Global El Nino stress + cross-theater demand (KB 'air-defence triage') dilute Western industrial/fiscal bandwidth for Ukraine."
+        },
+        {
+          "factor": "Ukraine winter-wheat / agriculture",
+          "tilt": 1,
+          "confidence": 1,
+          "mechanism": "Mild drought tilt + hard freeze can stress Ukraine's export agriculture more than Russia's larger, diversified base."
+        },
+        {
+          "factor": "European resolve / sanctions",
+          "tilt": -1,
+          "confidence": 2,
+          "mechanism": "A cold European winter reinforces the political case to sustain diversification away from Russian energy -> favours Ukraine."
+        },
+        {
+          "factor": "US energy & support bandwidth",
+          "tilt": -1,
+          "confidence": 1,
+          "mechanism": "El Nino's milder North-American winter (high-confidence) eases US energy markets, marginally freeing bandwidth for support."
+        }
+      ],
+      "raw_tilt_sum": 4,
+      "confidence_weighted_score": 0.625,
+      "verdict": "modest net advantage: RUSSIA",
+      "favours_russia": [
+        "Civilian energy & heating pressure",
+        "Russian hydrocarbon revenue",
+        "Grain export-revenue asymmetry",
+        "Western air-defence / munitions bandwidth",
+        "Ukraine winter-wheat / agriculture"
+      ],
+      "favours_ukraine": [
+        "European resolve / sanctions",
+        "US energy & support bandwidth"
+      ]
+    },
+    "escalation": {
+      "hsiang": {
+        "citation": "Hsiang, Meng & Cane 2011, Nature 476:438-441",
+        "onset_multiplier_el_nino_vs_la_nina": 2.0,
+        "share_civil_conflicts_since_1950_pct": 21
+      },
+      "theaters": [
+        {
+          "theater": "Africa (Sahel / Horn / Southern)",
+          "baseline_risk": 2.6,
+          "el_nino_delta": 0.6,
+          "confidence": 3,
+          "mechanism": "Strongest threat-multiplier: drought & food-price shocks raise intrastate-conflict onset (Hsiang ~2x in affected tropics)."
+        },
+        {
+          "theater": "Middle East",
+          "baseline_risk": 3.9,
+          "el_nino_delta": 0.3,
+          "confidence": 2,
+          "mechanism": "Food/energy price shocks + water stress on already-high tension; cross-theater coupling with the Iran/Gulf crisis."
+        },
+        {
+          "theater": "Russia-Ukraine / East Europe",
+          "baseline_risk": 3.6,
+          "el_nino_delta": 0.2,
+          "confidence": 2,
+          "mechanism": "Winter energy leverage + commodity-revenue effects; modulates endurance, not the great-power baseline."
+        },
+        {
+          "theater": "Indo-Pacific",
+          "baseline_risk": 3.0,
+          "el_nino_delta": 0.2,
+          "confidence": 1,
+          "mechanism": "Drought/food stress (China, SE Asia) and price transmission; great-power triggers (Taiwan) are decision-driven, not weather."
+        },
+        {
+          "theater": "Latin America / Caribbean",
+          "baseline_risk": 2.0,
+          "el_nino_delta": 0.3,
+          "confidence": 2,
+          "mechanism": "Andean/Central-American drought & flooding -> migration and instability pressure."
+        }
+      ],
+      "intrastate_risk": "elevated (onset rate up to ~2x in teleconnected tropics)",
+      "greatpower_risk": "marginal / indirect (decision-driven pathways, not weather)",
+      "verdict": "Super El Nino is a credible THREAT MULTIPLIER for localized and intrastate conflict and for simultaneous multi-theater economic strain (a polycrisis the KB treats as escalation-conducive via bandwidth dilution and resource competition). It is NOT a credible independent trigger of great-power / nuclear WW3 escalation, which remains decision-driven.",
+      "confidence": "medium (climate is second-order; outcomes dominated by manpower, Western support, attrition and political choice)"
+    }
+  },
+  "empirical": {
+    "n_winters": 77,
+    "year_range": [
+      1950,
+      2026
+    ],
+    "composites": {
+      "Very strong El Nino": {
+        "label": "Very strong El Nino",
+        "n": 3,
+        "mean_nao": 0.6211111111111111,
+        "ci_lo": 0.47888888888888886,
+        "ci_hi": 0.7633333333333333,
+        "mean_ao": -0.5249,
+        "members": [
+          "1982/83",
+          "1997/98",
+          "2015/16"
+        ]
+      },
+      "Strong El Nino": {
+        "label": "Strong El Nino",
+        "n": 5,
+        "mean_nao": -0.2293333333333334,
+        "ci_lo": -0.9106666666666667,
+        "ci_hi": 0.43133333333333335,
+        "mean_ao": -0.5631600000000001,
+        "members": [
+          "1957/58",
+          "1972/73",
+          "1991/92",
+          "2009/10",
+          "2023/24"
+        ]
+      },
+      "Strong+ El Nino (>=1.5)": {
+        "label": "Strong+ El Nino (>=1.5)",
+        "n": 8,
+        "mean_nao": 0.08958333333333332,
+        "ci_lo": -0.38500000000000006,
+        "ci_hi": 0.5417083333333328,
+        "mean_ao": -0.5488125,
+        "members": [
+          "1957/58",
+          "1972/73",
+          "1982/83",
+          "1991/92",
+          "1997/98",
+          "2009/10",
+          "2015/16",
+          "2023/24"
+        ]
+      },
+      "Moderate El Nino": {
+        "label": "Moderate El Nino",
+        "n": 4,
+        "mean_nao": -0.9858333333333333,
+        "ci_lo": -1.2233333333333334,
+        "ci_hi": -0.7333333333333334,
+        "mean_ao": -1.5299833333333333,
+        "members": [
+          "1963/64",
+          "1965/66",
+          "1968/69",
+          "1986/87"
+        ]
+      },
+      "Weak El Nino": {
+        "label": "Weak El Nino",
+        "n": 15,
+        "mean_nao": 0.2148888888888889,
+        "ci_lo": -0.06645555555555555,
+        "ci_hi": 0.5055555555555556,
+        "mean_ao": -0.08372666666666681,
+        "members": [
+          "1951/52",
+          "1953/54",
+          "1958/59",
+          "1969/70",
+          "1976/77",
+          "1977/78",
+          "1979/80",
+          "1987/88",
+          "1994/95",
+          "2002/03",
+          "2004/05",
+          "2006/07",
+          "2014/15",
+          "2018/19",
+          "2019/20"
+        ]
+      },
+      "All El Nino": {
+        "label": "All El Nino",
+        "n": 27,
+        "mean_nao": -0.00012345679012344937,
+        "ci_lo": -0.2518518518518518,
+        "ci_hi": 0.25259876543209875,
+        "mean_ao": -0.43579012345679025,
+        "members": [
+          "1951/52",
+          "1953/54",
+          "1957/58",
+          "1958/59",
+          "1963/64",
+          "1965/66",
+          "1968/69",
+          "1969/70",
+          "1972/73",
+          "1976/77",
+          "1977/78",
+          "1979/80",
+          "1982/83",
+          "1986/87",
+          "1987/88",
+          "1991/92",
+          "1994/95",
+          "1997/98",
+          "2002/03",
+          "2004/05",
+          "2006/07",
+          "2009/10",
+          "2014/15",
+          "2015/16",
+          "2018/19",
+          "2019/20",
+          "2023/24"
+        ]
+      },
+      "Neutral": {
+        "label": "Neutral",
+        "n": 22,
+        "mean_nao": 0.25409090909090903,
+        "ci_lo": 0.012265151515151514,
+        "ci_hi": 0.4828863636363636,
+        "mean_ao": -0.13620606060606064,
+        "members": [
+          "1952/53",
+          "1956/57",
+          "1959/60",
+          "1960/61",
+          "1961/62",
+          "1962/63",
+          "1966/67",
+          "1978/79",
+          "1980/81",
+          "1981/82",
+          "1985/86",
+          "1989/90",
+          "1990/91",
+          "1992/93",
+          "1993/94",
+          "2001/02",
+          "2003/04",
+          "2012/13",
+          "2013/14",
+          "2016/17",
+          "2024/25",
+          "2025/26"
+        ]
+      },
+      "All La Nina": {
+        "label": "All La Nina",
+        "n": 28,
+        "mean_nao": 0.19202380952380954,
+        "ci_lo": -0.008023809523809527,
+        "ci_hi": 0.3971607142857141,
+        "mean_ao": -0.10389404761904762,
+        "members": [
+          "1949/50",
+          "1950/51",
+          "1954/55",
+          "1955/56",
+          "1964/65",
+          "1967/68",
+          "1970/71",
+          "1971/72",
+          "1973/74",
+          "1974/75",
+          "1975/76",
+          "1983/84",
+          "1984/85",
+          "1988/89",
+          "1995/96",
+          "1996/97",
+          "1998/99",
+          "1999/00",
+          "2000/01",
+          "2005/06",
+          "2007/08",
+          "2008/09",
+          "2010/11",
+          "2011/12",
+          "2017/18",
+          "2020/21",
+          "2021/22",
+          "2022/23"
+        ]
+      },
+      "Strong+ La Nina (<=-1.5)": {
+        "label": "Strong+ La Nina (<=-1.5)",
+        "n": 7,
+        "mean_nao": 0.6971428571428572,
+        "ci_lo": 0.4404761904761906,
+        "ci_hi": 0.9899999999999999,
+        "mean_ao": 0.6231619047619048,
+        "members": [
+          "1949/50",
+          "1973/74",
+          "1975/76",
+          "1988/89",
+          "1998/99",
+          "1999/00",
+          "2007/08"
+        ]
+      },
+      "Climatology (all)": {
+        "label": "Climatology (all)",
+        "n": 77,
+        "mean_nao": 0.14238095238095239,
+        "ci_lo": 0.00887445887445886,
+        "ci_hi": 0.2738571428571428,
+        "mean_ao": -0.22950519480519482,
+        "members": [
+          "1949/50",
+          "1950/51",
+          "1951/52",
+          "1952/53",
+          "1953/54",
+          "1954/55",
+          "1955/56",
+          "1956/57",
+          "1957/58",
+          "1958/59",
+          "1959/60",
+          "1960/61",
+          "1961/62",
+          "1962/63",
+          "1963/64",
+          "1964/65",
+          "1965/66",
+          "1966/67",
+          "1967/68",
+          "1968/69",
+          "1969/70",
+          "1970/71",
+          "1971/72",
+          "1972/73",
+          "1973/74",
+          "1974/75",
+          "1975/76",
+          "1976/77",
+          "1977/78",
+          "1978/79",
+          "1979/80",
+          "1980/81",
+          "1981/82",
+          "1982/83",
+          "1983/84",
+          "1984/85",
+          "1985/86",
+          "1986/87",
+          "1987/88",
+          "1988/89",
+          "1989/90",
+          "1990/91",
+          "1991/92",
+          "1992/93",
+          "1993/94",
+          "1994/95",
+          "1995/96",
+          "1996/97",
+          "1997/98",
+          "1998/99",
+          "1999/00",
+          "2000/01",
+          "2001/02",
+          "2002/03",
+          "2003/04",
+          "2004/05",
+          "2005/06",
+          "2006/07",
+          "2007/08",
+          "2008/09",
+          "2009/10",
+          "2010/11",
+          "2011/12",
+          "2012/13",
+          "2013/14",
+          "2014/15",
+          "2015/16",
+          "2016/17",
+          "2017/18",
+          "2018/19",
+          "2019/20",
+          "2020/21",
+          "2021/22",
+          "2022/23",
+          "2023/24",
+          "2024/25",
+          "2025/26"
+        ]
+      }
+    },
+    "asymmetry": {
+      "en_strong_mean": 0.08958333333333332,
+      "ln_strong_mean": 0.6971428571428572,
+      "en_strong_n": 8,
+      "ln_strong_n": 7,
+      "asymmetry_ratio": 0.09517167381974252,
+      "super_minus_clim": 0.4787301587301587,
+      "super_p_value": 0.8797
+    },
+    "regression_roni": {
+      "predictor": "enso",
+      "n": 77,
+      "slope": -0.1360595341470022,
+      "intercept": 0.14987306179372237,
+      "r": -0.19867466627421468,
+      "r2": 0.03947162301917057,
+      "p_value": 0.08324495124797608,
+      "resid_std": 0.7090690608040656
+    },
+    "regression_oni": {
+      "predictor": "oni_djf",
+      "n": 77,
+      "slope": -0.08332255267290074,
+      "intercept": 0.14285708125336896,
+      "r": -0.11988782448125905,
+      "r2": 0.014373090458849177,
+      "p_value": 0.29901137800516464,
+      "resid_std": 0.7182732821221756
+    },
+    "qbo": {
+      "el_nino_qbo_E_mean": 0.12700000000000003,
+      "el_nino_qbo_E_n": 10,
+      "el_nino_qbo_W_mean": 0.8383333333333334,
+      "el_nino_qbo_W_n": 6
+    }
+  },
+  "mc_scenarios": {
+    "Neutral | QBO-E": {
+      "roni": 0.0,
+      "qbo_phase": "E",
+      "p_ssw": 0.47801418634752707,
+      "mean_nao": -0.020147682630318867,
+      "median_nao": -0.015852012396053966,
+      "std_nao": 0.666426846925098,
+      "skew": -0.028028586478450298,
+      "p_lower": 0.428125,
+      "p_middle": 0.336485,
+      "p_upper": 0.23539,
+      "p_severe_negative": 0.082065,
+      "quantiles": {
+        "5": -1.1198106942098098,
+        "25": -0.4834376617802336,
+        "50": -0.015852012396053966,
+        "75": 0.4453227353847786,
+        "95": 1.0663952498083176
+      }
+    },
+    "Neutral | QBO-W": {
+      "roni": 0.0,
+      "qbo_phase": "W",
+      "p_ssw": 0.3500089199648753,
+      "mean_nao": 0.07502548675988613,
+      "median_nao": 0.09250606740328868,
+      "std_nao": 0.6572908988973042,
+      "skew": -0.0922993249101405,
+      "p_lower": 0.366,
+      "p_middle": 0.355465,
+      "p_upper": 0.278535,
+      "p_severe_negative": 0.061735,
+      "quantiles": {
+        "5": -1.0291008004451956,
+        "25": -0.37233431478892415,
+        "50": 0.09250606740328868,
+        "75": 0.5314777754406722,
+        "95": 1.1319247914105959
+      }
+    },
+    "Moderate El Nino | QBO-E": {
+      "roni": 1.0,
+      "qbo_phase": "E",
+      "p_ssw": 0.6224593312018546,
+      "mean_nao": -0.1560367343860286,
+      "median_nao": -0.17084509375654036,
+      "std_nao": 0.6588736987113644,
+      "skew": 0.08920923611582984,
+      "p_lower": 0.516065,
+      "p_middle": 0.31076,
+      "p_upper": 0.173175,
+      "p_severe_negative": 0.111135,
+      "quantiles": {
+        "5": -1.2139137716730972,
+        "25": -0.6142067532920288,
+        "50": -0.17084509375654036,
+        "75": 0.2923094704055118,
+        "95": 0.949587077109165
+      }
+    },
+    "Moderate El Nino | QBO-W": {
+      "roni": 1.0,
+      "qbo_phase": "W",
+      "p_ssw": 0.49225062058619506,
+      "mean_nao": -0.05976172261782715,
+      "median_nao": -0.06021771518635674,
+      "std_nao": 0.665962840557727,
+      "skew": -0.000247535326604126,
+      "p_lower": 0.45269,
+      "p_middle": 0.329695,
+      "p_upper": 0.217615,
+      "p_severe_negative": 0.090495,
+      "quantiles": {
+        "5": -1.1539100187384685,
+        "25": -0.5237371943625297,
+        "50": -0.06021771518635674,
+        "75": 0.40550189256720187,
+        "95": 1.0330053477305807
+      }
+    },
+    "Strong El Nino | QBO-E": {
+      "roni": 1.6,
+      "qbo_phase": "E",
+      "p_ssw": 0.7011541763190893,
+      "mean_nao": -0.2335968807221087,
+      "median_nao": -0.2542607565497276,
+      "std_nao": 0.6485117653909585,
+      "skew": 0.134511881576169,
+      "p_lower": 0.565835,
+      "p_middle": 0.29282,
+      "p_upper": 0.141345,
+      "p_severe_negative": 0.13061,
+      "quantiles": {
+        "5": -1.2684825186810376,
+        "25": -0.6833580450707128,
+        "50": -0.2542607565497276,
+        "75": 0.19977107593082172,
+        "95": 0.8685301095324741
+      }
+    },
+    "Strong El Nino | QBO-W": {
+      "roni": 1.6,
+      "qbo_phase": "W",
+      "p_ssw": 0.5797628631972742,
+      "mean_nao": -0.14190927033938164,
+      "median_nao": -0.15308450124382125,
+      "std_nao": 0.6623116856375444,
+      "skew": 0.06146223491113375,
+      "p_lower": 0.505665,
+      "p_middle": 0.313365,
+      "p_upper": 0.18097,
+      "p_severe_negative": 0.109405,
+      "quantiles": {
+        "5": -1.2123997761764516,
+        "25": -0.6039498572380203,
+        "50": -0.15308450124382125,
+        "75": 0.3130784685756655,
+        "95": 0.9634192649915692
+      }
+    },
+    "Super El Nino | QBO-E": {
+      "roni": 2.2,
+      "qbo_phase": "E",
+      "p_ssw": 0.7695194939823948,
+      "mean_nao": -0.3020995601668046,
+      "median_nao": -0.3238496778392118,
+      "std_nao": 0.6346087079062638,
+      "skew": 0.14776903009421044,
+      "p_lower": 0.60972,
+      "p_middle": 0.27554,
+      "p_upper": 0.11474,
+      "p_severe_negative": 0.14927,
+      "quantiles": {
+        "5": -1.3081891674147033,
+        "25": -0.7399947845099877,
+        "50": -0.3238496778392118,
+        "75": 0.11664094773804458,
+        "95": 0.7748968408025704
+      }
+    },
+    "Super El Nino | QBO-W": {
+      "roni": 2.2,
+      "qbo_phase": "W",
+      "p_ssw": 0.6625324096989009,
+      "mean_nao": -0.22301295487229053,
+      "median_nao": -0.2403212176121547,
+      "std_nao": 0.6538845353948793,
+      "skew": 0.1107632035523499,
+      "p_lower": 0.557315,
+      "p_middle": 0.295535,
+      "p_upper": 0.14715,
+      "p_severe_negative": 0.130385,
+      "quantiles": {
+        "5": -1.2720332459916783,
+        "25": -0.6775643347852235,
+        "50": -0.2403212176121547,
+        "75": 0.22017112639589118,
+        "95": 0.878110805118029
+      }
+    }
+  },
+  "mc_validation": {
+    "RONI=+0.0": {
+      "mc_mean_nao_qbo_avg": 0.02743890206478363,
+      "mc_mean_qbo_E": -0.020147682630318867,
+      "mc_mean_qbo_W": 0.07502548675988613
+    },
+    "RONI=+1.0": {
+      "mc_mean_nao_qbo_avg": -0.10789922850192787,
+      "mc_mean_qbo_E": -0.1560367343860286,
+      "mc_mean_qbo_W": -0.05976172261782715
+    },
+    "RONI=+1.6": {
+      "mc_mean_nao_qbo_avg": -0.18775307553074516,
+      "mc_mean_qbo_E": -0.2335968807221087,
+      "mc_mean_qbo_W": -0.14190927033938164
+    },
+    "RONI=+2.2": {
+      "mc_mean_nao_qbo_avg": -0.2625562575195476,
+      "mc_mean_qbo_E": -0.3020995601668046,
+      "mc_mean_qbo_W": -0.22301295487229053
+    }
+  },
+  "hazard_tilts": {
+    "Neutral | QBO-E": [
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "cold",
+        "prob": 0.371765,
+        "baseline": 0.31309,
+        "tilt_ratio": 1.1874061771375644,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "flood",
+        "prob": 0.14306,
+        "baseline": 0.18125,
+        "tilt_ratio": 0.7892965517241379,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "drought",
+        "prob": 0.2043,
+        "baseline": 0.180905,
+        "tilt_ratio": 1.1293220198446698,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "windstorm",
+        "prob": 0.19203,
+        "baseline": 0.248335,
+        "tilt_ratio": 0.7732699780538386,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "cold",
+        "prob": 0.325305,
+        "baseline": 0.28124,
+        "tilt_ratio": 1.1566811264400514,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "flood",
+        "prob": 0.136155,
+        "baseline": 0.168195,
+        "tilt_ratio": 0.8095068224382412,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "drought",
+        "prob": 0.18957,
+        "baseline": 0.168805,
+        "tilt_ratio": 1.1230117591303574,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "windstorm",
+        "prob": 0.21231,
+        "baseline": 0.28773,
+        "tilt_ratio": 0.7378792618079449,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "cold",
+        "prob": 0.30281,
+        "baseline": 0.264505,
+        "tilt_ratio": 1.1448176783047581,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "flood",
+        "prob": 0.128585,
+        "baseline": 0.143005,
+        "tilt_ratio": 0.8991643648823469,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "drought",
+        "prob": 0.154645,
+        "baseline": 0.143185,
+        "tilt_ratio": 1.0800363166532807,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "windstorm",
+        "prob": 0.178095,
+        "baseline": 0.21504,
+        "tilt_ratio": 0.8281947544642857,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "cold",
+        "prob": 0.334535,
+        "baseline": 0.286795,
+        "tilt_ratio": 1.1664603636744015,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "flood",
+        "prob": 0.12788,
+        "baseline": 0.138925,
+        "tilt_ratio": 0.920496670865575,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "drought",
+        "prob": 0.14932,
+        "baseline": 0.139275,
+        "tilt_ratio": 1.0721234966792317,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "windstorm",
+        "prob": 0.173555,
+        "baseline": 0.19293,
+        "tilt_ratio": 0.8995749753796713,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "cold",
+        "prob": 0.342955,
+        "baseline": 0.294195,
+        "tilt_ratio": 1.1657404102720985,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "flood",
+        "prob": 0.128475,
+        "baseline": 0.138045,
+        "tilt_ratio": 0.9306747799630556,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "drought",
+        "prob": 0.14304,
+        "baseline": 0.136735,
+        "tilt_ratio": 1.0461110907960653,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "windstorm",
+        "prob": 0.173985,
+        "baseline": 0.189145,
+        "tilt_ratio": 0.9198498506436861,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "cold",
+        "prob": 0.21186,
+        "baseline": 0.22661,
+        "tilt_ratio": 0.9349101981377697,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "flood",
+        "prob": 0.289995,
+        "baseline": 0.246435,
+        "tilt_ratio": 1.1767606062450546,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "drought",
+        "prob": 0.179945,
+        "baseline": 0.253875,
+        "tilt_ratio": 0.708793697685869,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "windstorm",
+        "prob": 0.29309,
+        "baseline": 0.254605,
+        "tilt_ratio": 1.1511557117888493,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "cold",
+        "prob": 0.21298,
+        "baseline": 0.2232,
+        "tilt_ratio": 0.9542114695340501,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "flood",
+        "prob": 0.257525,
+        "baseline": 0.22212,
+        "tilt_ratio": 1.159395822078156,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "drought",
+        "prob": 0.164515,
+        "baseline": 0.224415,
+        "tilt_ratio": 0.7330837956464585,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "windstorm",
+        "prob": 0.268755,
+        "baseline": 0.23412,
+        "tilt_ratio": 1.1479369554074834,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "cold",
+        "prob": 0.21509,
+        "baseline": 0.22329,
+        "tilt_ratio": 0.9632764566259125,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "flood",
+        "prob": 0.205525,
+        "baseline": 0.18094,
+        "tilt_ratio": 1.1358737703106003,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "drought",
+        "prob": 0.14137,
+        "baseline": 0.182725,
+        "tilt_ratio": 0.7736762895060884,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "windstorm",
+        "prob": 0.227675,
+        "baseline": 0.20588,
+        "tilt_ratio": 1.1058626384301533,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "cold",
+        "prob": 0.24772,
+        "baseline": 0.331315,
+        "tilt_ratio": 0.7476872462762023,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "flood",
+        "prob": 0.15974,
+        "baseline": 0.146315,
+        "tilt_ratio": 1.091754092198339,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "drought",
+        "prob": 0.128855,
+        "baseline": 0.14866,
+        "tilt_ratio": 0.8667765370644425,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "windstorm",
+        "prob": 0.216455,
+        "baseline": 0.19699,
+        "tilt_ratio": 1.0988121224427636,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 0.8857142857142857,
+        "confidence": "low"
+      }
+    ],
+    "Neutral | QBO-W": [
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "cold",
+        "prob": 0.32787,
+        "baseline": 0.31309,
+        "tilt_ratio": 1.0472068734229776,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "flood",
+        "prob": 0.159425,
+        "baseline": 0.18125,
+        "tilt_ratio": 0.8795862068965518,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "drought",
+        "prob": 0.18264,
+        "baseline": 0.180905,
+        "tilt_ratio": 1.0095906691357341,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "windstorm",
+        "prob": 0.21558,
+        "baseline": 0.248335,
+        "tilt_ratio": 0.8681015563653935,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "cold",
+        "prob": 0.292205,
+        "baseline": 0.28124,
+        "tilt_ratio": 1.0389880529085478,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "flood",
+        "prob": 0.150425,
+        "baseline": 0.168195,
+        "tilt_ratio": 0.8943488213086,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "drought",
+        "prob": 0.171225,
+        "baseline": 0.168805,
+        "tilt_ratio": 1.014336068244424,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "windstorm",
+        "prob": 0.24264,
+        "baseline": 0.28773,
+        "tilt_ratio": 0.8432905849233657,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "cold",
+        "prob": 0.27465,
+        "baseline": 0.264505,
+        "tilt_ratio": 1.0383546624827509,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "flood",
+        "prob": 0.136105,
+        "baseline": 0.143005,
+        "tilt_ratio": 0.9517499388133283,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "drought",
+        "prob": 0.146465,
+        "baseline": 0.143185,
+        "tilt_ratio": 1.022907427453993,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "windstorm",
+        "prob": 0.19473,
+        "baseline": 0.21504,
+        "tilt_ratio": 0.9055524553571428,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "cold",
+        "prob": 0.298945,
+        "baseline": 0.286795,
+        "tilt_ratio": 1.0423647553130284,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "flood",
+        "prob": 0.133365,
+        "baseline": 0.138925,
+        "tilt_ratio": 0.9599784056145404,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "drought",
+        "prob": 0.142555,
+        "baseline": 0.139275,
+        "tilt_ratio": 1.0235505295279121,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "windstorm",
+        "prob": 0.18429,
+        "baseline": 0.19293,
+        "tilt_ratio": 0.95521691805318,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "cold",
+        "prob": 0.304995,
+        "baseline": 0.294195,
+        "tilt_ratio": 1.036710345179218,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "flood",
+        "prob": 0.133085,
+        "baseline": 0.138045,
+        "tilt_ratio": 0.9640696874207686,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "drought",
+        "prob": 0.138055,
+        "baseline": 0.136735,
+        "tilt_ratio": 1.0096537097305007,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "windstorm",
+        "prob": 0.18302,
+        "baseline": 0.189145,
+        "tilt_ratio": 0.9676174363583493,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "cold",
+        "prob": 0.22037,
+        "baseline": 0.22661,
+        "tilt_ratio": 0.9724637041613344,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "flood",
+        "prob": 0.25133,
+        "baseline": 0.246435,
+        "tilt_ratio": 1.0198632499442044,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "drought",
+        "prob": 0.207565,
+        "baseline": 0.253875,
+        "tilt_ratio": 0.817587395371738,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "windstorm",
+        "prob": 0.26053,
+        "baseline": 0.254605,
+        "tilt_ratio": 1.0232713418825237,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "cold",
+        "prob": 0.218725,
+        "baseline": 0.2232,
+        "tilt_ratio": 0.9799507168458781,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "flood",
+        "prob": 0.22487,
+        "baseline": 0.22212,
+        "tilt_ratio": 1.012380695119755,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "drought",
+        "prob": 0.18787,
+        "baseline": 0.224415,
+        "tilt_ratio": 0.8371543791636031,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "windstorm",
+        "prob": 0.241005,
+        "baseline": 0.23412,
+        "tilt_ratio": 1.0294079958995388,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "cold",
+        "prob": 0.220925,
+        "baseline": 0.22329,
+        "tilt_ratio": 0.9894083926732054,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "flood",
+        "prob": 0.183575,
+        "baseline": 0.18094,
+        "tilt_ratio": 1.0145628385100034,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "drought",
+        "prob": 0.15759,
+        "baseline": 0.182725,
+        "tilt_ratio": 0.8624435627308797,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "windstorm",
+        "prob": 0.21082,
+        "baseline": 0.20588,
+        "tilt_ratio": 1.023994559937828,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "cold",
+        "prob": 0.282485,
+        "baseline": 0.331315,
+        "tilt_ratio": 0.8526175995653682,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "flood",
+        "prob": 0.149375,
+        "baseline": 0.146315,
+        "tilt_ratio": 1.0209137819088951,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "drought",
+        "prob": 0.137405,
+        "baseline": 0.14866,
+        "tilt_ratio": 0.9242903269204897,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "windstorm",
+        "prob": 0.202855,
+        "baseline": 0.19699,
+        "tilt_ratio": 1.029773084928169,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 0.8857142857142857,
+        "confidence": "low"
+      }
+    ],
+    "Moderate El Nino | QBO-E": [
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "cold",
+        "prob": 0.43418,
+        "baseline": 0.31309,
+        "tilt_ratio": 1.3867578012712,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "flood",
+        "prob": 0.119775,
+        "baseline": 0.18125,
+        "tilt_ratio": 0.6608275862068966,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "drought",
+        "prob": 0.236385,
+        "baseline": 0.180905,
+        "tilt_ratio": 1.3066803018158701,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "windstorm",
+        "prob": 0.159475,
+        "baseline": 0.248335,
+        "tilt_ratio": 0.6421768981416233,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "cold",
+        "prob": 0.372165,
+        "baseline": 0.28124,
+        "tilt_ratio": 1.323300384013654,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "flood",
+        "prob": 0.11612,
+        "baseline": 0.168195,
+        "tilt_ratio": 0.6903891316626535,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "drought",
+        "prob": 0.21562,
+        "baseline": 0.168805,
+        "tilt_ratio": 1.2773318325878973,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "windstorm",
+        "prob": 0.17044,
+        "baseline": 0.28773,
+        "tilt_ratio": 0.5923608938935808,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "cold",
+        "prob": 0.34285,
+        "baseline": 0.264505,
+        "tilt_ratio": 1.2961947789266743,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "flood",
+        "prob": 0.11808,
+        "baseline": 0.143005,
+        "tilt_ratio": 0.8257053949162617,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "drought",
+        "prob": 0.16685,
+        "baseline": 0.143185,
+        "tilt_ratio": 1.165275692286203,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "windstorm",
+        "prob": 0.154465,
+        "baseline": 0.21504,
+        "tilt_ratio": 0.7183082217261904,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "cold",
+        "prob": 0.385265,
+        "baseline": 0.286795,
+        "tilt_ratio": 1.3433462926480586,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "flood",
+        "prob": 0.11963,
+        "baseline": 0.138925,
+        "tilt_ratio": 0.8611121108511788,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "drought",
+        "prob": 0.15936,
+        "baseline": 0.139275,
+        "tilt_ratio": 1.1442110931610123,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "windstorm",
+        "prob": 0.15881,
+        "baseline": 0.19293,
+        "tilt_ratio": 0.8231482921266782,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "cold",
+        "prob": 0.397745,
+        "baseline": 0.294195,
+        "tilt_ratio": 1.351977429935927,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "flood",
+        "prob": 0.121875,
+        "baseline": 0.138045,
+        "tilt_ratio": 0.8828642833858524,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "drought",
+        "prob": 0.15045,
+        "baseline": 0.136735,
+        "tilt_ratio": 1.1003035067831939,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "windstorm",
+        "prob": 0.161195,
+        "baseline": 0.189145,
+        "tilt_ratio": 0.8522297708107537,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "cold",
+        "prob": 0.19968,
+        "baseline": 0.22661,
+        "tilt_ratio": 0.8811614668372976,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "flood",
+        "prob": 0.34578,
+        "baseline": 0.246435,
+        "tilt_ratio": 1.4031286140361556,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "drought",
+        "prob": 0.14061,
+        "baseline": 0.253875,
+        "tilt_ratio": 0.5538552437223043,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "windstorm",
+        "prob": 0.3413,
+        "baseline": 0.254605,
+        "tilt_ratio": 1.340507845486145,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "cold",
+        "prob": 0.204605,
+        "baseline": 0.2232,
+        "tilt_ratio": 0.9166890681003584,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "flood",
+        "prob": 0.305005,
+        "baseline": 0.22212,
+        "tilt_ratio": 1.3731541509094183,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "drought",
+        "prob": 0.13145,
+        "baseline": 0.224415,
+        "tilt_ratio": 0.5857451596372792,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "windstorm",
+        "prob": 0.308005,
+        "baseline": 0.23412,
+        "tilt_ratio": 1.3155860242610626,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "cold",
+        "prob": 0.20652,
+        "baseline": 0.22329,
+        "tilt_ratio": 0.9248958753190919,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "flood",
+        "prob": 0.237615,
+        "baseline": 0.18094,
+        "tilt_ratio": 1.3132253785785344,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "drought",
+        "prob": 0.118025,
+        "baseline": 0.182725,
+        "tilt_ratio": 0.6459159939800246,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "windstorm",
+        "prob": 0.251915,
+        "baseline": 0.20588,
+        "tilt_ratio": 1.2236011268700213,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "cold",
+        "prob": 0.198865,
+        "baseline": 0.331315,
+        "tilt_ratio": 0.6002293889500927,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "flood",
+        "prob": 0.17467,
+        "baseline": 0.146315,
+        "tilt_ratio": 1.193794211119844,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "drought",
+        "prob": 0.11622,
+        "baseline": 0.14866,
+        "tilt_ratio": 0.7817839364993947,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "windstorm",
+        "prob": 0.235985,
+        "baseline": 0.19699,
+        "tilt_ratio": 1.1979542108736485,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 0.8857142857142857,
+        "confidence": "low"
+      }
+    ],
+    "Moderate El Nino | QBO-W": [
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "cold",
+        "prob": 0.389325,
+        "baseline": 0.31309,
+        "tilt_ratio": 1.2434922865629692,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "flood",
+        "prob": 0.136095,
+        "baseline": 0.18125,
+        "tilt_ratio": 0.7508689655172414,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "drought",
+        "prob": 0.21358,
+        "baseline": 0.180905,
+        "tilt_ratio": 1.1806196622536689,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "windstorm",
+        "prob": 0.182585,
+        "baseline": 0.248335,
+        "tilt_ratio": 0.7352366762639176,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "cold",
+        "prob": 0.33875,
+        "baseline": 0.28124,
+        "tilt_ratio": 1.2044872706585124,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "flood",
+        "prob": 0.130375,
+        "baseline": 0.168195,
+        "tilt_ratio": 0.7751419483337791,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "drought",
+        "prob": 0.19697,
+        "baseline": 0.168805,
+        "tilt_ratio": 1.166849323183555,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "windstorm",
+        "prob": 0.19982,
+        "baseline": 0.28773,
+        "tilt_ratio": 0.6944705105480833,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "cold",
+        "prob": 0.31411,
+        "baseline": 0.264505,
+        "tilt_ratio": 1.1875389879208333,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "flood",
+        "prob": 0.12539,
+        "baseline": 0.143005,
+        "tilt_ratio": 0.8768224887241706,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "drought",
+        "prob": 0.15814,
+        "baseline": 0.143185,
+        "tilt_ratio": 1.1044452980409958,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "windstorm",
+        "prob": 0.171015,
+        "baseline": 0.21504,
+        "tilt_ratio": 0.7952706473214285,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "cold",
+        "prob": 0.349045,
+        "baseline": 0.286795,
+        "tilt_ratio": 1.2170539932704545,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "flood",
+        "prob": 0.125425,
+        "baseline": 0.138925,
+        "tilt_ratio": 0.9028252654309881,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "drought",
+        "prob": 0.152295,
+        "baseline": 0.139275,
+        "tilt_ratio": 1.093484114162628,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "windstorm",
+        "prob": 0.168975,
+        "baseline": 0.19293,
+        "tilt_ratio": 0.8758357953661949,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "cold",
+        "prob": 0.35835,
+        "baseline": 0.294195,
+        "tilt_ratio": 1.2180696476826596,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "flood",
+        "prob": 0.1266,
+        "baseline": 0.138045,
+        "tilt_ratio": 0.9170922525263501,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "drought",
+        "prob": 0.14526,
+        "baseline": 0.136735,
+        "tilt_ratio": 1.0623468753428165,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "windstorm",
+        "prob": 0.170125,
+        "baseline": 0.189145,
+        "tilt_ratio": 0.8994422268629887,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "cold",
+        "prob": 0.20832,
+        "baseline": 0.22661,
+        "tilt_ratio": 0.9192886456908345,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "flood",
+        "prob": 0.306,
+        "baseline": 0.246435,
+        "tilt_ratio": 1.2417067380850935,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "drought",
+        "prob": 0.16803,
+        "baseline": 0.253875,
+        "tilt_ratio": 0.6618611521418021,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "windstorm",
+        "prob": 0.307055,
+        "baseline": 0.254605,
+        "tilt_ratio": 1.2060053808841145,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "cold",
+        "prob": 0.21047,
+        "baseline": 0.2232,
+        "tilt_ratio": 0.9429659498207884,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "flood",
+        "prob": 0.27105,
+        "baseline": 0.22212,
+        "tilt_ratio": 1.2202863317125878,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "drought",
+        "prob": 0.15472,
+        "baseline": 0.224415,
+        "tilt_ratio": 0.6894369805939888,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "windstorm",
+        "prob": 0.27993,
+        "baseline": 0.23412,
+        "tilt_ratio": 1.195668887749872,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "cold",
+        "prob": 0.212605,
+        "baseline": 0.22329,
+        "tilt_ratio": 0.9521474315912043,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "flood",
+        "prob": 0.2145,
+        "baseline": 0.18094,
+        "tilt_ratio": 1.1854758483475185,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "drought",
+        "prob": 0.13456,
+        "baseline": 0.182725,
+        "tilt_ratio": 0.7364071692433987,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "windstorm",
+        "prob": 0.23483,
+        "baseline": 0.20588,
+        "tilt_ratio": 1.14061589275306,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "cold",
+        "prob": 0.233585,
+        "baseline": 0.331315,
+        "tilt_ratio": 0.7050239198345984,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "flood",
+        "prob": 0.16397,
+        "baseline": 0.146315,
+        "tilt_ratio": 1.1206643201312239,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "drought",
+        "prob": 0.12497,
+        "baseline": 0.14866,
+        "tilt_ratio": 0.8406430781649402,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "windstorm",
+        "prob": 0.222175,
+        "baseline": 0.19699,
+        "tilt_ratio": 1.1278491293974313,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 0.8857142857142857,
+        "confidence": "low"
+      }
+    ],
+    "Strong El Nino | QBO-E": [
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "cold",
+        "prob": 0.469325,
+        "baseline": 0.31309,
+        "tilt_ratio": 1.4990098693666358,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "flood",
+        "prob": 0.10708,
+        "baseline": 0.18125,
+        "tilt_ratio": 0.5907862068965517,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "drought",
+        "prob": 0.25495,
+        "baseline": 0.180905,
+        "tilt_ratio": 1.4093032254498217,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "windstorm",
+        "prob": 0.141405,
+        "baseline": 0.248335,
+        "tilt_ratio": 0.569412285823585,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "cold",
+        "prob": 0.39866,
+        "baseline": 0.28124,
+        "tilt_ratio": 1.4175081780685537,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "flood",
+        "prob": 0.105745,
+        "baseline": 0.168195,
+        "tilt_ratio": 0.6287047771931389,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "drought",
+        "prob": 0.23043,
+        "baseline": 0.168805,
+        "tilt_ratio": 1.3650662006457153,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "windstorm",
+        "prob": 0.148055,
+        "baseline": 0.28773,
+        "tilt_ratio": 0.5145622632328919,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "cold",
+        "prob": 0.365805,
+        "baseline": 0.264505,
+        "tilt_ratio": 1.3829795277972061,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "flood",
+        "prob": 0.112555,
+        "baseline": 0.143005,
+        "tilt_ratio": 0.7870703821544702,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "drought",
+        "prob": 0.17361,
+        "baseline": 0.143185,
+        "tilt_ratio": 1.21248734155114,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "windstorm",
+        "prob": 0.141505,
+        "baseline": 0.21504,
+        "tilt_ratio": 0.6580403645833333,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "cold",
+        "prob": 0.413915,
+        "baseline": 0.286795,
+        "tilt_ratio": 1.4432434317195206,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "flood",
+        "prob": 0.114995,
+        "baseline": 0.138925,
+        "tilt_ratio": 0.827748785315818,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "drought",
+        "prob": 0.16497,
+        "baseline": 0.139275,
+        "tilt_ratio": 1.1844911147011308,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "windstorm",
+        "prob": 0.15055,
+        "baseline": 0.19293,
+        "tilt_ratio": 0.7803348364691857,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "cold",
+        "prob": 0.42853,
+        "baseline": 0.294195,
+        "tilt_ratio": 1.4566189092268735,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "flood",
+        "prob": 0.118405,
+        "baseline": 0.138045,
+        "tilt_ratio": 0.8577275526096563,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "drought",
+        "prob": 0.15447,
+        "baseline": 0.136735,
+        "tilt_ratio": 1.1297034409624456,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "windstorm",
+        "prob": 0.15437,
+        "baseline": 0.189145,
+        "tilt_ratio": 0.8161463427529144,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "cold",
+        "prob": 0.192705,
+        "baseline": 0.22661,
+        "tilt_ratio": 0.8503817130753276,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "flood",
+        "prob": 0.378515,
+        "baseline": 0.246435,
+        "tilt_ratio": 1.5359628299551606,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "drought",
+        "prob": 0.12046,
+        "baseline": 0.253875,
+        "tilt_ratio": 0.47448547513540124,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "windstorm",
+        "prob": 0.368265,
+        "baseline": 0.254605,
+        "tilt_ratio": 1.4464169988806188,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "cold",
+        "prob": 0.200015,
+        "baseline": 0.2232,
+        "tilt_ratio": 0.8961245519713261,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "flood",
+        "prob": 0.33212,
+        "baseline": 0.22212,
+        "tilt_ratio": 1.4952278047902035,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "drought",
+        "prob": 0.113895,
+        "baseline": 0.224415,
+        "tilt_ratio": 0.5075195508321636,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "windstorm",
+        "prob": 0.330965,
+        "baseline": 0.23412,
+        "tilt_ratio": 1.4136553903980866,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "cold",
+        "prob": 0.20187,
+        "baseline": 0.22329,
+        "tilt_ratio": 0.9040709391374446,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "flood",
+        "prob": 0.255995,
+        "baseline": 0.18094,
+        "tilt_ratio": 1.4148060130429976,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "drought",
+        "prob": 0.105195,
+        "baseline": 0.182725,
+        "tilt_ratio": 0.5757011903133123,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "windstorm",
+        "prob": 0.26618,
+        "baseline": 0.20588,
+        "tilt_ratio": 1.2928890615892754,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "cold",
+        "prob": 0.17333,
+        "baseline": 0.331315,
+        "tilt_ratio": 0.5231577199945671,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "flood",
+        "prob": 0.183185,
+        "baseline": 0.146315,
+        "tilt_ratio": 1.2519905682944332,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "drought",
+        "prob": 0.10953,
+        "baseline": 0.14866,
+        "tilt_ratio": 0.7367819184716804,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "windstorm",
+        "prob": 0.247225,
+        "baseline": 0.19699,
+        "tilt_ratio": 1.255012944819534,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 0.8857142857142857,
+        "confidence": "low"
+      }
+    ],
+    "Strong El Nino | QBO-W": [
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "cold",
+        "prob": 0.427215,
+        "baseline": 0.31309,
+        "tilt_ratio": 1.364511801718356,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "flood",
+        "prob": 0.12214,
+        "baseline": 0.18125,
+        "tilt_ratio": 0.6738758620689655,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "drought",
+        "prob": 0.23302,
+        "baseline": 0.180905,
+        "tilt_ratio": 1.2880793786794174,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "windstorm",
+        "prob": 0.163135,
+        "baseline": 0.248335,
+        "tilt_ratio": 0.6569150542613809,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "cold",
+        "prob": 0.36704,
+        "baseline": 0.28124,
+        "tilt_ratio": 1.3050775138671598,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "flood",
+        "prob": 0.118395,
+        "baseline": 0.168195,
+        "tilt_ratio": 0.70391509854633,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "drought",
+        "prob": 0.213075,
+        "baseline": 0.168805,
+        "tilt_ratio": 1.2622552649506826,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "windstorm",
+        "prob": 0.175465,
+        "baseline": 0.28773,
+        "tilt_ratio": 0.6098251833315956,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "cold",
+        "prob": 0.338635,
+        "baseline": 0.264505,
+        "tilt_ratio": 1.2802593523751915,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "flood",
+        "prob": 0.118995,
+        "baseline": 0.143005,
+        "tilt_ratio": 0.8321037725953638,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "drought",
+        "prob": 0.16555,
+        "baseline": 0.143185,
+        "tilt_ratio": 1.156196528966023,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "windstorm",
+        "prob": 0.156935,
+        "baseline": 0.21504,
+        "tilt_ratio": 0.729794456845238,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "cold",
+        "prob": 0.38024,
+        "baseline": 0.286795,
+        "tilt_ratio": 1.325825066685263,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "flood",
+        "prob": 0.12052,
+        "baseline": 0.138925,
+        "tilt_ratio": 0.8675184452042469,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "drought",
+        "prob": 0.1581,
+        "baseline": 0.139275,
+        "tilt_ratio": 1.1351642434033387,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "windstorm",
+        "prob": 0.160155,
+        "baseline": 0.19293,
+        "tilt_ratio": 0.8301197325454828,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "cold",
+        "prob": 0.3919,
+        "baseline": 0.294195,
+        "tilt_ratio": 1.3321096551606928,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "flood",
+        "prob": 0.12261,
+        "baseline": 0.138045,
+        "tilt_ratio": 0.888188634141041,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "drought",
+        "prob": 0.14958,
+        "baseline": 0.136735,
+        "tilt_ratio": 1.0939408344608184,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "windstorm",
+        "prob": 0.162515,
+        "baseline": 0.189145,
+        "tilt_ratio": 0.8592085437098521,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "cold",
+        "prob": 0.201175,
+        "baseline": 0.22661,
+        "tilt_ratio": 0.8877587043819778,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "flood",
+        "prob": 0.34021,
+        "baseline": 0.246435,
+        "tilt_ratio": 1.3805263051108814,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "drought",
+        "prob": 0.144805,
+        "baseline": 0.253875,
+        "tilt_ratio": 0.5703791235844411,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "windstorm",
+        "prob": 0.33627,
+        "baseline": 0.254605,
+        "tilt_ratio": 1.32075175271499,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "cold",
+        "prob": 0.205495,
+        "baseline": 0.2232,
+        "tilt_ratio": 0.9206765232974911,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "flood",
+        "prob": 0.29993,
+        "baseline": 0.22212,
+        "tilt_ratio": 1.3503061408247792,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "drought",
+        "prob": 0.13537,
+        "baseline": 0.224415,
+        "tilt_ratio": 0.6032127977185126,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "windstorm",
+        "prob": 0.304145,
+        "baseline": 0.23412,
+        "tilt_ratio": 1.299098752776354,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "cold",
+        "prob": 0.207385,
+        "baseline": 0.22329,
+        "tilt_ratio": 0.9287697612969682,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "flood",
+        "prob": 0.234405,
+        "baseline": 0.18094,
+        "tilt_ratio": 1.2954846910578093,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "drought",
+        "prob": 0.120485,
+        "baseline": 0.182725,
+        "tilt_ratio": 0.6593788479956219,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "windstorm",
+        "prob": 0.24984,
+        "baseline": 0.20588,
+        "tilt_ratio": 1.2135224402564602,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "cold",
+        "prob": 0.204715,
+        "baseline": 0.331315,
+        "tilt_ratio": 0.6178863015559211,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "flood",
+        "prob": 0.17314,
+        "baseline": 0.146315,
+        "tilt_ratio": 1.1833373201653965,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "drought",
+        "prob": 0.117435,
+        "baseline": 0.14866,
+        "tilt_ratio": 0.7899569487420961,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "windstorm",
+        "prob": 0.234115,
+        "baseline": 0.19699,
+        "tilt_ratio": 1.1884613432153917,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 0.8857142857142857,
+        "confidence": "low"
+      }
+    ],
+    "Super El Nino | QBO-E": [
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "cold",
+        "prob": 0.50101,
+        "baseline": 0.31309,
+        "tilt_ratio": 1.600210802005813,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "flood",
+        "prob": 0.09578,
+        "baseline": 0.18125,
+        "tilt_ratio": 0.5284413793103448,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "drought",
+        "prob": 0.27158,
+        "baseline": 0.180905,
+        "tilt_ratio": 1.501229927309914,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "windstorm",
+        "prob": 0.12606,
+        "baseline": 0.248335,
+        "tilt_ratio": 0.507620754223126,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "cold",
+        "prob": 0.42315,
+        "baseline": 0.28124,
+        "tilt_ratio": 1.5045868297539469,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "flood",
+        "prob": 0.09626,
+        "baseline": 0.168195,
+        "tilt_ratio": 0.5723118998781176,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "drought",
+        "prob": 0.24417,
+        "baseline": 0.168805,
+        "tilt_ratio": 1.4464618939012468,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "windstorm",
+        "prob": 0.128175,
+        "baseline": 0.28773,
+        "tilt_ratio": 0.4454697111875717,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "cold",
+        "prob": 0.386125,
+        "baseline": 0.264505,
+        "tilt_ratio": 1.459802272168768,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "flood",
+        "prob": 0.107555,
+        "baseline": 0.143005,
+        "tilt_ratio": 0.7521065697003602,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "drought",
+        "prob": 0.17993,
+        "baseline": 0.143185,
+        "tilt_ratio": 1.2566260432307854,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "windstorm",
+        "prob": 0.13047,
+        "baseline": 0.21504,
+        "tilt_ratio": 0.6067243303571428,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "cold",
+        "prob": 0.440135,
+        "baseline": 0.286795,
+        "tilt_ratio": 1.5346676197283773,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "flood",
+        "prob": 0.110965,
+        "baseline": 0.138925,
+        "tilt_ratio": 0.7987403275148461,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "drought",
+        "prob": 0.17013,
+        "baseline": 0.139275,
+        "tilt_ratio": 1.2215401184706516,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "windstorm",
+        "prob": 0.143355,
+        "baseline": 0.19293,
+        "tilt_ratio": 0.7430415176488883,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "cold",
+        "prob": 0.456775,
+        "baseline": 0.294195,
+        "tilt_ratio": 1.5526266591886335,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "flood",
+        "prob": 0.11524,
+        "baseline": 0.138045,
+        "tilt_ratio": 0.8348002462964975,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "drought",
+        "prob": 0.158115,
+        "baseline": 0.136735,
+        "tilt_ratio": 1.1563608439682598,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "windstorm",
+        "prob": 0.148185,
+        "baseline": 0.189145,
+        "tilt_ratio": 0.7834465621613048,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "cold",
+        "prob": 0.18681,
+        "baseline": 0.22661,
+        "tilt_ratio": 0.8243678566700499,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "flood",
+        "prob": 0.407585,
+        "baseline": 0.246435,
+        "tilt_ratio": 1.6539249700732443,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "drought",
+        "prob": 0.103025,
+        "baseline": 0.253875,
+        "tilt_ratio": 0.40580994583948793,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "windstorm",
+        "prob": 0.39327,
+        "baseline": 0.254605,
+        "tilt_ratio": 1.5446279531038274,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "cold",
+        "prob": 0.19587,
+        "baseline": 0.2232,
+        "tilt_ratio": 0.8775537634408601,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "flood",
+        "prob": 0.356765,
+        "baseline": 0.22212,
+        "tilt_ratio": 1.6061813434179721,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "drought",
+        "prob": 0.098675,
+        "baseline": 0.224415,
+        "tilt_ratio": 0.43969877236370114,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "windstorm",
+        "prob": 0.351225,
+        "baseline": 0.23412,
+        "tilt_ratio": 1.5001922091235265,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "cold",
+        "prob": 0.19773,
+        "baseline": 0.22329,
+        "tilt_ratio": 0.8855300282144296,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "flood",
+        "prob": 0.272495,
+        "baseline": 0.18094,
+        "tilt_ratio": 1.5059964629158837,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "drought",
+        "prob": 0.094375,
+        "baseline": 0.182725,
+        "tilt_ratio": 0.5164865234642222,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "windstorm",
+        "prob": 0.2786,
+        "baseline": 0.20588,
+        "tilt_ratio": 1.3532154653196036,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "cold",
+        "prob": 0.150295,
+        "baseline": 0.331315,
+        "tilt_ratio": 0.4536317401868313,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "flood",
+        "prob": 0.191025,
+        "baseline": 0.146315,
+        "tilt_ratio": 1.305573591224413,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "drought",
+        "prob": 0.1033,
+        "baseline": 0.14866,
+        "tilt_ratio": 0.694874209605812,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "windstorm",
+        "prob": 0.25751,
+        "baseline": 0.19699,
+        "tilt_ratio": 1.3072237169399463,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 0.8857142857142857,
+        "confidence": "low"
+      }
+    ],
+    "Super El Nino | QBO-W": [
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "cold",
+        "prob": 0.4638,
+        "baseline": 0.31309,
+        "tilt_ratio": 1.4813631863042576,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "flood",
+        "prob": 0.10932,
+        "baseline": 0.18125,
+        "tilt_ratio": 0.6031448275862069,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "drought",
+        "prob": 0.252625,
+        "baseline": 0.180905,
+        "tilt_ratio": 1.3964511760316187,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "windstorm",
+        "prob": 0.14471,
+        "baseline": 0.248335,
+        "tilt_ratio": 0.5827209213360984,
+        "confidence": "documented"
+      },
+      {
+        "region": "Scandinavia & Baltic",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "cold",
+        "prob": 0.395155,
+        "baseline": 0.28124,
+        "tilt_ratio": 1.4050455127293415,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "flood",
+        "prob": 0.107455,
+        "baseline": 0.168195,
+        "tilt_ratio": 0.6388715479057047,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "drought",
+        "prob": 0.2287,
+        "baseline": 0.168805,
+        "tilt_ratio": 1.3548176890494947,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "windstorm",
+        "prob": 0.151945,
+        "baseline": 0.28773,
+        "tilt_ratio": 0.5280818823202308,
+        "confidence": "documented"
+      },
+      {
+        "region": "British Isles",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "cold",
+        "prob": 0.36241,
+        "baseline": 0.264505,
+        "tilt_ratio": 1.3701442316780401,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "flood",
+        "prob": 0.113345,
+        "baseline": 0.143005,
+        "tilt_ratio": 0.7925946645222195,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "drought",
+        "prob": 0.1728,
+        "baseline": 0.143185,
+        "tilt_ratio": 1.2068303244054894,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "windstorm",
+        "prob": 0.14394,
+        "baseline": 0.21504,
+        "tilt_ratio": 0.6693638392857143,
+        "confidence": "documented"
+      },
+      {
+        "region": "Central Europe",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "cold",
+        "prob": 0.409905,
+        "baseline": 0.286795,
+        "tilt_ratio": 1.4292613190606531,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "flood",
+        "prob": 0.1158,
+        "baseline": 0.138925,
+        "tilt_ratio": 0.8335432787475257,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "drought",
+        "prob": 0.164315,
+        "baseline": 0.139275,
+        "tilt_ratio": 1.1797881888350383,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "windstorm",
+        "prob": 0.151855,
+        "baseline": 0.19293,
+        "tilt_ratio": 0.7870989478049033,
+        "confidence": "documented"
+      },
+      {
+        "region": "Ukraine",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.31,
+        "tilt_ratio": 1.1290322580645162,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "cold",
+        "prob": 0.4244,
+        "baseline": 0.294195,
+        "tilt_ratio": 1.4425806013018576,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "flood",
+        "prob": 0.1188,
+        "baseline": 0.138045,
+        "tilt_ratio": 0.8605889383896556,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "drought",
+        "prob": 0.15395,
+        "baseline": 0.136735,
+        "tilt_ratio": 1.1259004644019455,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "windstorm",
+        "prob": 0.15541,
+        "baseline": 0.189145,
+        "tilt_ratio": 0.8216447698855375,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Russia",
+        "hazard": "heat",
+        "prob": 0.35000000000000003,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "cold",
+        "prob": 0.1941,
+        "baseline": 0.22661,
+        "tilt_ratio": 0.8565376638277216,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "flood",
+        "prob": 0.373875,
+        "baseline": 0.246435,
+        "tilt_ratio": 1.5171343356260272,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "drought",
+        "prob": 0.124115,
+        "baseline": 0.253875,
+        "tilt_ratio": 0.48888232397833575,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "windstorm",
+        "prob": 0.36487,
+        "baseline": 0.254605,
+        "tilt_ratio": 1.4330826181732488,
+        "confidence": "documented"
+      },
+      {
+        "region": "Iberia",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "cold",
+        "prob": 0.20075,
+        "baseline": 0.2232,
+        "tilt_ratio": 0.8994175627240143,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "flood",
+        "prob": 0.328445,
+        "baseline": 0.22212,
+        "tilt_ratio": 1.478682694039258,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "drought",
+        "prob": 0.11723,
+        "baseline": 0.224415,
+        "tilt_ratio": 0.5223804112915803,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "windstorm",
+        "prob": 0.32782,
+        "baseline": 0.23412,
+        "tilt_ratio": 1.4002221083205195,
+        "confidence": "documented"
+      },
+      {
+        "region": "Western Mediterranean",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "cold",
+        "prob": 0.20243,
+        "baseline": 0.22329,
+        "tilt_ratio": 0.9065788884410408,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "flood",
+        "prob": 0.25357,
+        "baseline": 0.18094,
+        "tilt_ratio": 1.4014037802586494,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "drought",
+        "prob": 0.107475,
+        "baseline": 0.182725,
+        "tilt_ratio": 0.5881789574497195,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "windstorm",
+        "prob": 0.264345,
+        "baseline": 0.20588,
+        "tilt_ratio": 1.2839761025840295,
+        "confidence": "documented"
+      },
+      {
+        "region": "Eastern Med & Balkans",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.31,
+        "tilt_ratio": 1.0,
+        "confidence": "low"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "cold",
+        "prob": 0.177605,
+        "baseline": 0.331315,
+        "tilt_ratio": 0.5360608484372877,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "flood",
+        "prob": 0.18219,
+        "baseline": 0.146315,
+        "tilt_ratio": 1.2451901718894165,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "drought",
+        "prob": 0.11051,
+        "baseline": 0.14866,
+        "tilt_ratio": 0.7433741423382215,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "windstorm",
+        "prob": 0.245695,
+        "baseline": 0.19699,
+        "tilt_ratio": 1.247246053099142,
+        "confidence": "documented"
+      },
+      {
+        "region": "Greenland & Iceland",
+        "hazard": "heat",
+        "prob": 0.31,
+        "baseline": 0.35000000000000003,
+        "tilt_ratio": 0.8857142857142857,
+        "confidence": "low"
+      }
+    ]
+  },
+  "figures": {
+    "enso_history": "figs\\01_enso_history.png",
+    "composites": "figs\\02_composites.png",
+    "regression": "figs\\03_regression.png",
+    "qbo": "figs\\04_qbo_conditioning.png",
+    "mc_distributions": "figs\\05_mc_distributions.png",
+    "tercile_bars": "figs\\06_tercile_bars.png",
+    "ssw_tail": "figs\\07_ssw_tail.png",
+    "hazard_heatmap": "figs\\08_hazard_heatmap.png",
+    "precursors": "figs\\09_precursors_wwv.png",
+    "sst_current": "figs\\10_sst_current.png",
+    "sst_composite": "figs\\11_sst_composite.png",
+    "nino34_validation": "figs\\12_nino34_validation.png",
+    "global_sst": "figs\\13_global_sst.png",
+    "global_teleconnections": "figs\\14_global_teleconnections.png",
+    "economy_gdp": "figs\\15_economy_gdp.png",
+    "economy_commodities": "figs\\16_economy_commodities.png",
+    "conflict_balance": "figs\\17_conflict_balance.png",
+    "escalation_risk": "figs\\18_escalation_risk.png"
+  }
+}

@@ -1,0 +1,20 @@
+# Core (no credentials needed) — runs the full simulation + report pipeline
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+matplotlib>=3.7
+scipy>=1.10          # regression + bootstrap statistics (composite.py)
+
+# Climate data access (credential-gated modules)
+cdsapi>=0.7.7        # Copernicus CDS / EWDS — seasonal forecasts, ERA5, floods, UTCI
+xarray>=2024.1
+netCDF4>=1.6
+cfgrib>=0.9          # GRIB reading (needs eccodes)
+
+# Analysis stack (optional, for the fuller pipeline — see docs/LANDSCAPE.md)
+# xeofs>=2.0         # EOF / rotated-EOF / MCA teleconnection modes
+# xclim>=0.50        # extreme-weather indices (heatwave, dry-spell, etc.)
+# climpred>=2.3      # seasonal-forecast skill verification
+# xskillscore>=0.0.24
+# regionmask>=0.12
+# cartopy>=0.22

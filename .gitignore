@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# temp/scratch
+report/_*.png
+report/_*.html
+report/i18n/missing_en.json
+report/i18n/translations/*.add.json
+
+# generated localized site (published copies live at repo root for GitHub Pages)
+report/report_*.html
+report/index.html
+
+# OS
+Thumbs.db
+.DS_Store
